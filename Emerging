@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(154, 95, 193);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h1{
+    color: rgb(58, 2, 110);
+    text-align: center;
+    font-size: x-large;
+    font-weight:bolder;
+    text-transform: capitalize;
+    text-shadow: 1000cap;
+    font-style: oblique;
+}
+h2{
+    color: black;
+    text-align: center;
+
+}
+h3{
+    color: black;
+    text-align: center;
+
+}
+h4{
+    color: black;
+    text-align: center;
+
+}
+b1{
+    color: black;
+    text-align: center;
+}
+b2{
+    color: black;
+    text-align: justify;
+}
+b3{
+    color: black;
+    text-align: center;
+}
+b4{
+    color: black;
+    text-align: center;
+}
+nav{
+    background-color: rgb(92, 15, 125);
+    padding: 15px;
+ }
+nav a{
+    color: rgb(36, 1, 36);
+    text-decoration: none;
+    margin-right: 20px;
+}
+nav a:hover{
+    text-decoration: underline;
+}
